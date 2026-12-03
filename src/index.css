@@ -1,8 +1,14 @@
-/* @import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap'); */
 
-/* body * {
-    font-family: 'Nanum Pen Script', cursive;
-} */
+@font-face {
+    font-family: 'GeuriunXGukhanbakSingoyangI';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2607161334@x-6/x/GriunXHangeul_Gowoon-Rg.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+body * {
+    font-family: 'GeuriunXGukhanbakSingoyangI', cursive;
+}
 html,
 body {
     margin: 0;

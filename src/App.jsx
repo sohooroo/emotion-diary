@@ -11,22 +11,28 @@ import Button from './components/Button'
 import { createContext, useEffect, useReducer, useRef, useState } from 'react'
 
 // DiaryStateConotext -> 다이어리 상태를 저장
-const DiaryStateContext=createContext()
-const DiaryDispatchContext=createContext()
+export const DiaryStateContext=createContext()
+export const DiaryDispatchContext=createContext()
 
 
 const mockData = [
   {
     id:1,
-    createdDate:new Date().getTime(),
+    createdDate:new Date("2026-12-03").getTime(),
     emotionID:1,
     content:'1번 일기 내용'
   },
   {
     id:2,
-    createdDate:new Date().getTime(),
+    createdDate:new Date("2026-12-01").getTime(),
     emotionID:2,
     content:'2번 일기 내용'
+  },
+  {
+    id:3,
+    createdDate:new Date("2026-11-07").getTime(),
+    emotionID:3,
+    content:'3번 일기 내용'
   }
 ]
 
