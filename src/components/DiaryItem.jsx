@@ -4,21 +4,21 @@ import { getEmotionImage } from './../util/getEmotionImage'
 import Button from './Button'
 import { useNavigate } from 'react-router-dom'
 
-const DiaryItem = ({id, emotionID, createdDate, content}) => {
+const DiaryItem = ({id, emotionId, createdDate, content}) => {
 
     const nav = useNavigate()
 
     return (
         <div className='DiaryItem'>
-            <div className={`img-section bg-${emotionID}`}
+            <div className={`img-section bg-${emotionId}`}
             onClick={()=>nav(`/diary/${id}`)}
             >
-                <img src={getEmotionImage(emotionID)} alt="emotion icon" />
+                <img src={getEmotionImage(emotionId)} alt="emotion icon" />
             </div>
             <div className="info-section"
             onClick={()=>nav(`/diary/${id}`)}
             >
-                <div className="created-date">{new Date(createdDate).toLocaleDateString}</div>
+                <div className="created-date">{new Date(createdDate).toLocaleDateString()}</div>
                 <div className="content">{content}</div>
             </div>
             <div className="button-section">

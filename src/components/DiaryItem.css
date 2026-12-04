@@ -44,9 +44,10 @@
     cursor: pointer;
 }
 .info-section .content{
-    font-size: 18px;
+    font-size: 16px;
 }
 .info-section .created-date{
-    font-size: 25px;
+    font-size: 22px;
+    margin-bottom: 6px;
     font-weight: bold;
 }

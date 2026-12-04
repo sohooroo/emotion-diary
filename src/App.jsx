@@ -19,19 +19,19 @@ const mockData = [
   {
     id:1,
     createdDate:new Date("2026-12-03").getTime(),
-    emotionID:1,
+    emotionId:1,
     content:'1번 일기 내용'
   },
   {
     id:2,
     createdDate:new Date("2026-12-01").getTime(),
-    emotionID:2,
+    emotionId:2,
     content:'2번 일기 내용'
   },
   {
     id:3,
     createdDate:new Date("2026-11-07").getTime(),
-    emotionID:3,
+    emotionId:3,
     content:'3번 일기 내용'
   }
 ]
@@ -57,7 +57,7 @@ const reducer = (state, action)=>{
 
 function App() {
   const [data, dispatch] = useReducer(reducer, mockData)
-  const idRef = useRef(3)
+  const idRef = useRef(4)
 
   const [isDataLoaded, setIsDataLoaded]=useState(false)
 
@@ -69,24 +69,24 @@ function App() {
     setIsDataLoaded(true)
   },[])
 
-  const onCreate =(createDate, emotionId, content)=>{
+  const onCreate =(createdDate, emotionId, content)=>{
     dispatch({
       type:'CREATE',
       data:{
         id:idRef.current++,
-        createDate,
+        createdDate,
         emotionId,
         content
       }
     })
   }
 
-  const onUpdate=(id, createDate, emotionId, content)=>{
+  const onUpdate=(id, createdDate, emotionId, content)=>{
     dispatch({
       type:"UPDATE",
       data:{
         id,
-        createDate,
+        createdDate,
         emotionId,
         content
       }
