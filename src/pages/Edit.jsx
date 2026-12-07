@@ -5,6 +5,7 @@ import Button from '../components/Button'
 import Editor from '../components/Editor'
 import { DiaryDispatchContext} from '../App'
 import useDiary from '../hooks/useDiary'
+import useTitle from '../hooks/useTitle'
 
 const Edit = () => {
 
@@ -13,9 +14,11 @@ const Edit = () => {
     const nav = useNavigate()
 
     const curDiaryItem = useDiary(id)
+
+    useTitle (`${id}번의 일기 수정하기`)
     
     const onClickDelete=()=>{
-        if(window.confirm('일기를 정말 살제할까요?')){
+        if(window.confirm('일기를 정말 삭제할까요?')){
             onDelete(id)
             nav('/', {replace: true})
         }
